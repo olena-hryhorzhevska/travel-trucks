@@ -1,0 +1,30 @@
+.headertwo {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 28px 0;
+}
+
+.logo {
+  justify-self: start;
+  cursor: pointer;
+}
+
+.headerGray {
+  background: var(--inputs);
+  margin-bottom: 48px;
+}
+
+.nav {
+  justify-self: center;
+  display: flex;
+  gap: 32px;
+}
+
+.actions {
+  justify-self: end;
+}
+
+.active {
+  color: var(--button-hover);
+}

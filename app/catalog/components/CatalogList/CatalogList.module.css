@@ -1,0 +1,26 @@
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.loadMore {
+  display: block;
+  margin: 40px auto;
+  width: 145px;
+  height: 56px;
+  border: 1px solid var(--gray-light);
+  color: var(--main);
+  border-radius: 200px;
+  background-color: transparent;
+}
+
+.loadMore:hover {
+  border: 1px solid var(--button-hover);
+}
+
+.noResults {
+  text-align: center;
+  color: var(--button-hover);
+  font-size: 20px;
+}
